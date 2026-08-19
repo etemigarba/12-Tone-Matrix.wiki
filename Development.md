@@ -2,9 +2,9 @@
 
 ## ⚠️ Permission Required
 
-**This project is the intellectual property of Ethereal Multimedia Technology.**
+**This project is the intellectual property of Etemi Joshua Garba.**
 
-> ANY contribution, adoption, editing, refactoring, forking, or redistribution REQUIRES EXPLICIT WRITTEN PERMISSION from Ethereal Multimedia Technology.
+> ANY contribution, adoption, editing, refactoring, forking, or redistribution REQUIRES EXPLICIT WRITTEN PERMISSION from Etemi Joshua Garba.
 
 Unauthorized contributions will be rejected.
 
@@ -74,7 +74,7 @@ public List<Integer> getPitchClassRow(String[] chromatic, String[] row)
 
 ## Pull Request Process
 
-1. Obtain written permission from Ethereal Multimedia Technology
+1. Obtain written permission from Etemi Joshua Garba
 2. Discuss/approve issue (for features)
 3. Sign CLA if required
 4. Develop on feature branch
@@ -144,7 +144,7 @@ Current: **1.0.0** (2016)
 
 ## Release Process
 
-1. Permission from Ethereal Multimedia Technology
+1. Permission from Etemi Joshua Garba
 2. Update `CHANGELOG.md`
 3. Tag: `git tag -a vX.Y.Z -m "Release vX.Y.Z"`
 4. Build artifacts (if applicable)

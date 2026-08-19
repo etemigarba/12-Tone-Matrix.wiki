@@ -32,7 +32,7 @@ java TwelveToneMatrix
 
 ## Copyright & License
 
-> **Copyright © 2016 Ethereal Multimedia Technology. All rights reserved.**
+> **Copyright © 2016 Etemi Joshua Garba. All rights reserved.**
 > 
 > **Explicit written permission required** for any adoption, editing, refactoring, or redistribution of this codebase.
 > 

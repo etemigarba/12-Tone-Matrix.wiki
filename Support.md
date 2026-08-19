@@ -12,7 +12,7 @@ Before requesting support, please check:
 ## Issue Reporting
 
 ### GitHub Issues (Permission Required)
-**Requires explicit written permission from Ethereal Multimedia Technology.**
+**Requires explicit written permission from Etemi Joshua Garba.**
 
 If you have permission:
 1. Visit: https://github.com/etemigarba/12-Tone-Matrix/issues
@@ -38,13 +38,13 @@ Clear description of the issue or request.
 - Version: [v1.0.0 or commit hash]
 
 ## Permission
-[ ] I have explicit written permission from Ethereal Multimedia Technology
+[ ] I have explicit written permission from Etemi Joshua Garba
 ```
 
 ## Feature Requests
 
 All feature requests require:
-1. **Explicit permission** from Ethereal Multimedia Technology
+1. **Explicit permission** from Etemi Joshua Garba
 2. **Design approval** before implementation
 3. **Implementation plan** with breaking change analysis
 
@@ -61,17 +61,17 @@ Common requests (all require permission):
 
 **Do NOT open public issues for security vulnerabilities.**
 
-Report privately to Ethereal Multimedia Technology through official channels.
+Report privately to Etemi Joshua Garba through official channels.
 
 ## Professional Services
 
-Ethereal Multimedia Technology offers:
+Etemi Joshua Garba offers:
 - **Custom development** — Extensions, integrations, new features
 - **Commercial licensing** — Production use, redistribution rights
 - **Training/consulting** — Twelve-tone theory, algorithm implementation
 - **Code audits** — Security, quality, architecture reviews
 
-Contact Ethereal Multimedia Technology for rates and availability.
+Contact Etemi Joshua Garba for rates and availability.
 
 ## Community
 
@@ -109,12 +109,12 @@ Contact Ethereal Multimedia Technology for rates and availability.
 
 ## Contact
 
-**Ethereal Multimedia Technology**  
+**Etemi Joshua Garba**  
 R&D Division — Software Development  
 Project: 12 Tone Matrix (2016)
 
-For all inquiries: Contact Ethereal Multimedia Technology through official channels.
+For all inquiries: Contact Etemi Joshua Garba through official channels.
 
 ---
 
-*Support is provided at the discretion of Ethereal Multimedia Technology. No warranty or SLA implied.*
+*Support is provided at the discretion of Etemi Joshua Garba. No warranty or SLA implied.*

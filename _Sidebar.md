@@ -21,5 +21,5 @@
 * [Support](Support)
 
 ---
-*Copyright © 2016 Ethereal Multimedia Technology*
+*Copyright © 2016 Etemi Joshua Garba*
 *Explicit permission required for adoption, editing, and refactoring.*

@@ -6,7 +6,7 @@
 A Java implementation of the **Twelve-Tone Matrix** (Babbitt Square) — a mathematical tool for twelve-tone serial composition developed from Arnold Schoenberg's method.
 
 ### Who owns this code?
-**Ethereal Multimedia Technology** — all rights reserved. Explicit permission required for any adoption, editing, refactoring, or redistribution.
+**Etemi Joshua Garba** — all rights reserved. Explicit permission required for any adoption, editing, refactoring, or redistribution.
 
 ### Is this open source?
 **No** — this is proprietary software with a restrictive license. Educational/personal use permitted; commercial use requires separate agreement.
@@ -69,10 +69,10 @@ Zero-configuration philosophy for 2016 educational code. Direct `javac` works ev
 ## Development
 
 ### Can I contribute?
-**Only with explicit written permission** from Ethereal Multimedia Technology. See [Development](Development) and [License & Legal](License-Legal).
+**Only with explicit written permission** from Etemi Joshua Garba. See [Development](Development) and [License & Legal](License-Legal).
 
 ### How do I report a bug?
-Open a GitHub Issue (with permission) or contact Ethereal Multimedia Technology directly.
+Open a GitHub Issue (with permission) or contact Etemi Joshua Garba directly.
 
 ### What testing exists?
 Currently **no automated tests**. Contributions adding features must include JUnit 5 tests.
@@ -92,7 +92,7 @@ When tests exist: `java -jar junit-platform-console-standalone.jar --class-path 
 License terminates automatically. Must cease use and destroy all copies. Legal action possible.
 
 ### How do I request permission?
-Contact Ethereal Multimedia Technology through official channels.
+Contact Etemi Joshua Garba through official channels.
 
 ## Troubleshooting
 
